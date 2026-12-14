@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phan Tien Dung - Data Intern CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="toolbar">
+    <button id="copyEmailBtn" class="btn-secondary" type="button">Copy Email</button>
+    <button id="printBtn" class="btn-print" type="button">Export / Print PDF (A4)</button>
+  </div>
+
+  <main class="page">
+    <header>
+      <div class="header-identity">
+        <img src="Student.jpg" alt="Phan Tien Dung" class="avatar" />
+        <div class="header-left">
+          <h1>PHAN TIEN DUNG</h1>
+          <div class="role">Data Analyst / Junior Data Engineering Intern</div>
+        </div>
+      </div>
+      <div class="header-right">
+        <div>Ho Chi Minh City, Vietnam &nbsp;|&nbsp; +84 568 052 579</div>
+        <div>
+          <a id="emailLink" href="mailto:dungptk24416@st.uel.edu.vn">dungptk24416@st.uel.edu.vn</a> &nbsp;|&nbsp;
+          <a href="https://github.com/Tdung123790" target="_blank" rel="noopener noreferrer">github.com/Tdung123790</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- SUMMARY -->
+    <section>
+      <h2>Summary</h2>
+      <p class="summary-text">
+        Third-year Digital Business &amp; AI student at the University of Economics and Law (VNU-HCM) working with SQL,
+        Python (Polars, Pandas), and data pipelines (Dagster, DuckDB). Built partitioned ingestion pipelines and
+        web-based analytics interfaces. Available 3.5 days/week (Mon, Tue, Thu, Fri afternoon) for a Data Analyst or
+        Junior Data Engineering internship.
+      </p>
+    </section>
+
+    <!-- TECHNICAL SKILLS (1-column for ATS) -->
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="skills-list">
+        <div class="skill-item">
+          <span class="skill-label">Core (Project-backed):</span> Python (Polars, Pandas, NumPy), SQL, Dagster, DuckDB, Git
+        </div>
+        <div class="skill-item">
+          <span class="skill-label">ML &amp; Web Visualization:</span> scikit-learn, LightGBM, Pytest, FastAPI, Next.js, d3-geo, Three.js
+        </div>
+        <div class="skill-item">
+          <span class="skill-label">Familiar with:</span> SQL Server, dbt, Power BI, Docker
+        </div>
+        <div class="skill-item">
+          <span class="skill-label">Languages:</span> Vietnamese (Native), English (IELTS 7.5 - C1)
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section>
+      <h2>Selected Data Projects</h2>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">
+            NYC Yellow Taxi &amp; Weather Data Warehouse (Team Project)
+            <a href="https://github.com/Tdung123790/datawarehouse" target="_blank" rel="noopener noreferrer">[GitHub]</a>
+          </div>
+          <div class="entry-date">Oct 2026 - Nov 2026</div>
+        </div>
+        <div class="tech-stack">Dagster, Python, DuckDB, dbt, Open-Meteo API | Role: Data Ingestion &amp; Bronze Pipeline</div>
+        <ul>
+          <li>Built the Bronze ingestion layer and Dagster orchestration for 20 monthly NYC TLC Yellow Taxi Parquet partitions (Jan 2025 - Aug 2026, 78.4M rows, 1.25 GiB) plus 14,592 hourly Open-Meteo weather records.</li>
+          <li>Implemented parallel backfill (1m 31s for all 20 partitions), HTTP <code>Content-Length</code> checks, MD5 hashing, and thread-safe <code>manifest.json</code> tracking via <code>filelock</code>, verified with partition-level error replay tests.</li>
+          <li>Team warehouse analysis on 77.5M valid trips showed Manhattan accounts for 86.01% of pickups (top 15 zones = 46.58%), demand peaks at 18:00-19:00, and light rain (0-1 mm) averaged 5,765 pickups/hour vs 5,266 with no rain.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">
+            Early Session Intent Prediction from E-Commerce Clickstream
+            <a href="https://github.com/Tdung123790/ecommerce-predict" target="_blank" rel="noopener noreferrer">[GitHub]</a>
+          </div>
+          <div class="entry-date">Dec 2026 - Present</div>
+        </div>
+        <div class="tech-stack">Python, Polars (Lazy / Out-of-Core), LightGBM, scikit-learn, Pytest</div>
+        <ul>
+          <li>Designing a single-node, out-of-core ML pipeline in Polars Lazy on 20M+ REES46 clickstream events to predict session outcomes (Buyer / Cart Abandoner / No-cart) from the first 1-10 actions.</li>
+          <li>Designing leakage controls: prefix truncation, 30-day user-history features via <code>join_asof</code>, temporal splits with boundary purging, and a Pytest suite.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">
+            AI-Commerce Patent Analytics Web Platform (Team Project)
+            <a href="https://github.com/Tdung123790/ML" target="_blank" rel="noopener noreferrer">[GitHub]</a>
+          </div>
+          <div class="entry-date">Oct 2026</div>
+        </div>
+        <div class="tech-stack">Next.js, FastAPI, d3-geo, Three.js, Vercel, Render | Role: Web &amp; Visualization</div>
+        <ul>
+          <li>Built the web interface and REST API layer to display pre-processed global AI-commerce patent datasets.</li>
+          <li>Developed interactive map and trend visualizations (d3-geo, Three.js) allowing users to filter patent volume by country, topic, and year.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section>
+      <h2>Experience</h2>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">ESL Instructor (IELTS Writing &amp; Speaking)</div>
+          <div class="entry-date">2023 - Present</div>
+        </div>
+        <div class="entry-sub">Galaxy Language Center</div>
+        <ul>
+          <li>Taught IELTS Writing and Speaking, coaching students to break down charts, tables, and complex data into clear written and spoken summaries.</li>
+          <li>Graded essays and mock tests against standardized rubrics and tracked individual score progress to adjust study plans.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section>
+      <h2>Education</h2>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">Bachelor of Digital Business and Artificial Intelligence</div>
+          <div class="entry-date">2024 - Present</div>
+        </div>
+        <div class="entry-sub">University of Economics and Law - Vietnam National University, Ho Chi Minh City (UEL - VNU-HCM)</div>
+        <ul>
+          <li><strong>GPA:</strong> 8.57/10 (3.55/4.0) &nbsp;|&nbsp; <strong>Honors:</strong> Academic Encouragement Scholarship (Semester 1, 2025-2026)</li>
+          <li><strong>Relevant Coursework:</strong> Advanced Data Analytics, Business Intelligence &amp; Decision Support Systems, Data Science, Database Management, Data Warehousing, Management Information Systems.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
